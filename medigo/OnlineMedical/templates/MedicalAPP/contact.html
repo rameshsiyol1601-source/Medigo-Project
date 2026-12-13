@@ -1,0 +1,803 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+    Contact Us - MediCare
+{% endblock %}
+
+{% block content %}
+
+<!-- ================= PAGE HEADER ================= -->
+
+<section class="contact-header">
+
+    <div class="container text-center">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            We are here to help you with your healthcare needs
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT INFORMATION ================= -->
+
+<section class="contact-info-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                GET IN TOUCH
+            </span>
+
+            <h2>
+                Contact MediCare
+            </h2>
+
+            <p>
+                Have a question? Send us a message and our team
+                will get back to you.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <!-- PHONE -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="bi bi-telephone-fill"></i>
+                    </div>
+
+                    <h4>Phone</h4>
+
+                    <p>
+                        +91 98765 43210
+                    </p>
+
+                    <a href="tel:+919876543210">
+                        Call Us
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- EMAIL -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="bi bi-envelope-fill"></i>
+                    </div>
+
+                    <h4>Email</h4>
+
+                    <p>
+                        info@medicare.com
+                    </p>
+
+                    <a href="mailto:info@medicare.com">
+                        Send Email
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- LOCATION -->
+
+            <div class="col-lg-4 col-md-6 mx-md-auto">
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+
+                    <h4>Location</h4>
+
+                    <p>
+                        Pune, Maharashtra, India
+                    </p>
+
+                    <a href="#">
+                        View Location
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT FORM ================= -->
+
+<section class="contact-form-section">
+
+    <div class="container">
+
+        <div class="row g-5 align-items-center">
+
+
+            <!-- LEFT CONTENT -->
+
+            <div class="col-lg-5">
+
+                <span class="section-label">
+                    SEND US A MESSAGE
+                </span>
+
+                <h2>
+                    How Can We Help You?
+                </h2>
+
+                <p>
+                    If you have questions about our services,
+                    medicines or healthcare platform, please
+                    contact us using the form.
+                </p>
+
+
+                <div class="contact-feature">
+
+                    <i class="bi bi-clock-fill"></i>
+
+                    <div>
+
+                        <h5>Working Hours</h5>
+
+                        <p>
+                            Monday - Saturday<br>
+                            9:00 AM - 8:00 PM
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-feature">
+
+                    <i class="bi bi-headset"></i>
+
+                    <div>
+
+                        <h5>Customer Support</h5>
+
+                        <p>
+                            Our support team is available to
+                            help with your questions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- FORM -->
+
+            <div class="col-lg-7">
+
+                <div class="contact-form-card">
+
+                    <h3>
+                        Send a Message
+                    </h3>
+
+                    <p class="form-subtitle">
+                        Fill in the form below.
+                    </p>
+
+
+                    <form method="POST">
+
+                        {% csrf_token %}
+
+
+                        <!-- NAME -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                name="name"
+                                class="form-control"
+                                placeholder="Enter your name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- EMAIL -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                name="email"
+                                class="form-control"
+                                placeholder="Enter your email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- PHONE -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                name="phone"
+                                class="form-control"
+                                placeholder="Enter your phone number"
+                            >
+
+                        </div>
+
+
+                        <!-- SUBJECT -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Subject
+                            </label>
+
+                            <input
+                                type="text"
+                                name="subject"
+                                class="form-control"
+                                placeholder="Enter subject"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- MESSAGE -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Message
+                            </label>
+
+                            <textarea
+                                name="message"
+                                class="form-control"
+                                rows="5"
+                                placeholder="Write your message..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- BUTTON -->
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary send-btn"
+                        >
+
+                            <i class="bi bi-send-fill"></i>
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FAQ ================= -->
+
+<section class="faq-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                FAQ
+            </span>
+
+            <h2>
+                Frequently Asked Questions
+            </h2>
+
+        </div>
+
+
+        <div class="accordion" id="faqAccordion">
+
+
+            <!-- FAQ 1 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqOne"
+                    >
+
+                        How can I contact MediCare?
+
+                    </button>
+
+                </h2>
+
+                <div
+                    id="faqOne"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#faqAccordion"
+                >
+
+                    <div class="accordion-body">
+
+                        You can contact us by phone, email or
+                        by submitting the contact form on this page.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 2 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqTwo"
+                    >
+
+                        How can I book an appointment?
+
+                    </button>
+
+                </h2>
+
+                <div
+                    id="faqTwo"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                >
+
+                    <div class="accordion-body">
+
+                        You can log in to your account and use
+                        the appointment section to book an appointment.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 3 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqThree"
+                    >
+
+                        Can I get medicine information?
+
+                    </button>
+
+                </h2>
+
+                <div
+                    id="faqThree"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                >
+
+                    <div class="accordion-body">
+
+                        Yes. You can visit the medicine section
+                        to view available medicine information.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 4 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faqFour"
+                    >
+
+                        Is MediCare available online?
+
+                    </button>
+
+                </h2>
+
+                <div
+                    id="faqFour"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                >
+
+                    <div class="accordion-body">
+
+                        Yes. MediCare is designed as an online
+                        healthcare platform that can be accessed
+                        through a web browser.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CSS ================= -->
+
+<style>
+
+    /* ================= PAGE HEADER ================= */
+
+    .contact-header {
+        background: linear-gradient(
+            135deg,
+            #0d6efd,
+            #0dcaf0
+        );
+
+        color: white;
+        padding: 70px 20px;
+    }
+
+    .contact-header h1 {
+        font-size: 48px;
+        font-weight: bold;
+    }
+
+    .contact-header p {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+
+    /* ================= SECTION HEADING ================= */
+
+    .section-heading {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .section-label {
+        color: #0d6efd;
+        font-size: 14px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    .section-heading h2 {
+        color: #12304a;
+        font-size: 40px;
+        font-weight: bold;
+        margin: 12px 0;
+    }
+
+    .section-heading p {
+        color: #777;
+    }
+
+
+    /* ================= CONTACT INFO ================= */
+
+    .contact-info-section {
+        padding: 90px 0;
+        background: white;
+    }
+
+    .contact-card {
+        background: #f8fbff;
+        padding: 35px 25px;
+        text-align: center;
+        border-radius: 18px;
+        height: 100%;
+        border: 1px solid #e5eef7;
+        transition: 0.3s;
+    }
+
+    .contact-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .contact-icon {
+        width: 70px;
+        height: 70px;
+        margin: 0 auto 20px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border-radius: 50%;
+
+        background: #e7f1ff;
+        color: #0d6efd;
+
+        font-size: 30px;
+    }
+
+    .contact-card h4 {
+        color: #12304a;
+        font-weight: bold;
+    }
+
+    .contact-card p {
+        color: #777;
+        margin-bottom: 15px;
+    }
+
+    .contact-card a {
+        color: #0d6efd;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+
+    /* ================= CONTACT FORM ================= */
+
+    .contact-form-section {
+        padding: 90px 0;
+        background: #f5faff;
+    }
+
+    .contact-form-section h2 {
+        color: #12304a;
+        font-size: 40px;
+        font-weight: bold;
+        margin: 15px 0;
+    }
+
+    .contact-form-section > .container > .row > .col-lg-5 > p {
+        color: #777;
+        line-height: 1.8;
+    }
+
+    .contact-feature {
+        display: flex;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .contact-feature > i {
+        color: #0d6efd;
+        font-size: 25px;
+    }
+
+    .contact-feature h5 {
+        color: #12304a;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    .contact-feature p {
+        color: #777;
+        margin: 0;
+        line-height: 1.6;
+    }
+
+
+    /* FORM CARD */
+
+    .contact-form-card {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+
+    .contact-form-card h3 {
+        color: #12304a;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    .form-subtitle {
+        color: #777;
+        margin-bottom: 25px;
+    }
+
+    .form-label {
+        color: #12304a;
+        font-weight: 600;
+    }
+
+    .form-control {
+        padding: 12px 15px;
+        border-radius: 8px;
+        border: 1px solid #d9e2ec;
+    }
+
+    .form-control:focus {
+        border-color: #0d6efd;
+        box-shadow: 0 0 0 0.2rem rgba(13,110,253,0.12);
+    }
+
+    .send-btn {
+        border-radius: 25px;
+        padding: 11px 25px;
+    }
+
+
+    /* ================= FAQ ================= */
+
+    .faq-section {
+        padding: 90px 0;
+        background: white;
+    }
+
+    .accordion {
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .accordion-item {
+        border: 1px solid #e2eaf2;
+        margin-bottom: 12px;
+        border-radius: 10px !important;
+        overflow: hidden;
+    }
+
+    .accordion-button {
+        font-weight: 600;
+        color: #12304a;
+        background: #f8fbff;
+    }
+
+    .accordion-button:not(.collapsed) {
+        color: #0d6efd;
+        background: #e7f1ff;
+        box-shadow: none;
+    }
+
+    .accordion-button:focus {
+        box-shadow: none;
+    }
+
+    .accordion-body {
+        color: #666;
+        line-height: 1.7;
+    }
+
+
+    /* ================= RESPONSIVE ================= */
+
+    @media (max-width: 991px) {
+
+        .contact-header h1 {
+            font-size: 40px;
+        }
+
+        .contact-form-section h2,
+        .section-heading h2 {
+            font-size: 34px;
+        }
+
+    }
+
+
+    @media (max-width: 576px) {
+
+        .contact-header {
+            padding: 50px 15px;
+        }
+
+        .contact-header h1 {
+            font-size: 32px;
+        }
+
+        .contact-info-section,
+        .contact-form-section,
+        .faq-section {
+            padding: 60px 0;
+        }
+
+        .contact-form-card {
+            padding: 25px 20px;
+        }
+
+        .contact-form-section h2,
+        .section-heading h2 {
+            font-size: 29px;
+        }
+
+    }
+
+</style>
+
+{% endblock %}
+

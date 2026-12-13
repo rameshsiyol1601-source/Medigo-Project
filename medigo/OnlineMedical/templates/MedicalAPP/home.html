@@ -1,0 +1,944 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+    Home - MediCare
+{% endblock %}
+
+
+{% block content %}
+
+<!-- ================================================= -->
+<!-- HERO SECTION -->
+<!-- ================================================= -->
+
+<section class="hero-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- HERO CONTENT -->
+
+            <div class="col-lg-6">
+
+                <span class="hero-small-title">
+                    🩺 Welcome to MediCare
+                </span>
+
+                <h1>
+                    Your Health,
+                    <span>Our Priority</span>
+                </h1>
+
+                <p>
+                    Get quality healthcare services from trusted
+                    medical professionals. Find doctors, learn about
+                    medicines and manage your healthcare easily.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="/login/"
+                       class="btn btn-primary btn-lg">
+
+                        <i class="bi bi-calendar-check"></i>
+                        Book Appointment
+
+                    </a>
+
+                    <a href="/services/"
+                       class="btn btn-outline-primary btn-lg">
+
+                        Our Services
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO IMAGE -->
+
+            <div class="col-lg-6">
+
+                <div class="hero-image-box">
+
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRWx-mnjT7PyiXlJ3DW4QoMebnUN915-kIa5JO7pPd6A&s=10"
+                        alt="Medical Doctor"
+                        class="hero-image"
+                    >
+
+                    <div class="hero-card">
+
+                        <i class="bi bi-shield-check"></i>
+
+                        <div>
+                            <strong>Trusted Healthcare</strong>
+                            <small>Professional Medical Services</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================================= -->
+<!-- FEATURES -->
+<!-- ================================================= -->
+
+<section class="features-section">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-person-badge"></i>
+                    </div>
+
+                    <div>
+                        <h5>Expert Doctors</h5>
+
+                        <p>
+                            Connect with experienced healthcare
+                            professionals.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-calendar-check"></i>
+                    </div>
+
+                    <div>
+                        <h5>Easy Appointment</h5>
+
+                        <p>
+                            Book your medical appointment quickly
+                            and easily.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-heart-pulse"></i>
+                    </div>
+
+                    <div>
+                        <h5>Quality Healthcare</h5>
+
+                        <p>
+                            We focus on providing reliable healthcare
+                            services.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================================= -->
+<!-- ABOUT SECTION -->
+<!-- ================================================= -->
+
+<section class="about-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- IMAGE -->
+
+            <div class="col-lg-6">
+
+                <img
+                    src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=900&q=80"
+                    alt="Healthcare"
+                    class="about-image"
+                >
+
+            </div>
+
+
+            <!-- CONTENT -->
+
+            <div class="col-lg-6">
+
+                <span class="section-label">
+                    ABOUT MEDICARE
+                </span>
+
+                <h2>
+                    Healthcare Made
+                    <span>Simple & Accessible</span>
+                </h2>
+
+                <p>
+                    MediCare is an online medical platform designed
+                    to make healthcare services easier and more
+                    accessible for everyone.
+                </p>
+
+                <p>
+                    Our platform allows users to explore medical
+                    services, find doctors, learn about medicines
+                    and manage their healthcare requirements.
+                </p>
+
+
+                <div class="about-list">
+
+                    <div>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Experienced Medical Professionals
+                    </div>
+
+                    <div>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Easy Appointment Booking
+                    </div>
+
+                    <div>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Reliable Healthcare Information
+                    </div>
+
+                    <div>
+                        <i class="bi bi-check-circle-fill"></i>
+                        User-Friendly Online Platform
+                    </div>
+
+                </div>
+
+
+                <a href="/about/"
+                   class="btn btn-primary mt-3">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================================= -->
+<!-- SERVICES SECTION -->
+<!-- ================================================= -->
+
+<section class="services-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                OUR SERVICES
+            </span>
+
+            <h2>
+                Healthcare Services
+            </h2>
+
+            <p>
+                We provide convenient medical services
+                for your healthcare needs.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <!-- SERVICE 1 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-person-vcard"></i>
+                    </div>
+
+                    <h4>Find Doctors</h4>
+
+                    <p>
+                        Find experienced doctors and healthcare
+                        professionals for your medical needs.
+                    </p>
+
+                    <a href="/services/">
+                        Learn More
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 2 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-calendar2-check"></i>
+                    </div>
+
+                    <h4>Appointments</h4>
+
+                    <p>
+                        Schedule appointments and manage your
+                        healthcare visits conveniently.
+                    </p>
+
+                    <a href="/login/">
+                        Book Now
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVICE 3 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-person-plus"></i>
+                    </div>
+
+                    <h4>Medicine</h4>
+
+                    <p>
+                        Get useful information about medicines
+                        and healthcare products.
+                    </p>
+
+                    <a href="/medical/add/">
+                        View Appointment
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================================= -->
+<!-- WHY CHOOSE US -->
+<!-- ================================================= -->
+
+<section class="why-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                WHY CHOOSE US
+            </span>
+
+            <h2>
+                Why Choose MediCare?
+            </h2>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <div class="col-md-3">
+
+                <div class="why-card">
+
+                    <i class="bi bi-shield-check"></i>
+
+                    <h5>Trusted</h5>
+
+                    <p>
+                        Reliable healthcare platform.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <div class="why-card">
+
+                    <i class="bi bi-clock-history"></i>
+
+                    <h5>Available</h5>
+
+                    <p>
+                        Healthcare information anytime.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <div class="why-card">
+
+                    <i class="bi bi-person-heart"></i>
+
+                    <h5>Patient First</h5>
+
+                    <p>
+                        Patient-focused healthcare services.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <div class="why-card">
+
+                    <i class="bi bi-laptop"></i>
+
+                    <h5>Online</h5>
+
+                    <p>
+                        Convenient digital healthcare.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================================= -->
+<!-- APPOINTMENT CTA -->
+<!-- ================================================= -->
+
+<section class="appointment-section">
+
+    <div class="container">
+
+        <div class="appointment-box">
+
+            <div>
+
+                <span>
+                    TAKE CARE OF YOUR HEALTH
+                </span>
+
+                <h2>
+                    Need Medical Assistance?
+                </h2>
+
+                <p>
+                    Connect with healthcare professionals
+                    and get the care you need.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <a href="/login/"
+                   class="btn btn-light btn-lg">
+
+                    <i class="bi bi-calendar-check"></i>
+                    Book Appointment
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================================= -->
+<!-- HOME PAGE CSS -->
+<!-- ================================================= -->
+
+<style>
+
+    /* ================= HERO ================= */
+
+    .hero-section {
+        padding: 90px 0;
+        background: linear-gradient(
+            135deg,
+            #eef8ff,
+            #ffffff
+        );
+    }
+
+    .hero-small-title {
+        color: #0d6efd;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    .hero-section h1 {
+        font-size: 55px;
+        font-weight: 700;
+        color: #12304a;
+        margin-top: 15px;
+    }
+
+    .hero-section h1 span {
+        color: #0d6efd;
+        display: block;
+    }
+
+    .hero-section p {
+        font-size: 18px;
+        line-height: 1.8;
+        color: #666;
+        max-width: 600px;
+        margin: 20px 0 30px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero-buttons .btn {
+        border-radius: 30px;
+        padding: 12px 25px;
+    }
+
+
+    /* ================= HERO IMAGE ================= */
+
+    .hero-image-box {
+        position: relative;
+        padding: 20px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 430px;
+        object-fit: cover;
+        border-radius: 25px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    }
+
+    .hero-card {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        background: white;
+        padding: 18px 22px;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .hero-card i {
+        font-size: 35px;
+        color: #198754;
+    }
+
+    .hero-card strong {
+        display: block;
+        color: #12304a;
+    }
+
+    .hero-card small {
+        color: #777;
+    }
+
+
+    /* ================= FEATURES ================= */
+
+    .features-section {
+        padding: 50px 0;
+        background-color: white;
+    }
+
+    .feature-card {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 25px;
+        height: 100%;
+        border-radius: 15px;
+        background: #f8fbff;
+        border: 1px solid #e8f1f8;
+    }
+
+    .feature-icon {
+        min-width: 65px;
+        height: 65px;
+        border-radius: 50%;
+        background: #e7f1ff;
+        color: #0d6efd;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 28px;
+    }
+
+    .feature-card h5 {
+        margin-bottom: 7px;
+        font-weight: bold;
+        color: #12304a;
+    }
+
+    .feature-card p {
+        margin: 0;
+        color: #777;
+    }
+
+
+    /* ================= ABOUT ================= */
+
+    .about-section {
+        padding: 90px 0;
+        background: #f8fbfd;
+    }
+
+    .about-image {
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+
+    .section-label {
+        color: #0d6efd;
+        font-weight: bold;
+        letter-spacing: 1px;
+        font-size: 14px;
+    }
+
+    .about-section h2 {
+        font-size: 40px;
+        font-weight: bold;
+        color: #12304a;
+        margin: 15px 0;
+    }
+
+    .about-section h2 span {
+        color: #0d6efd;
+    }
+
+    .about-section p {
+        color: #666;
+        line-height: 1.8;
+    }
+
+    .about-list {
+        margin-top: 20px;
+    }
+
+    .about-list div {
+        margin-bottom: 12px;
+        color: #444;
+    }
+
+    .about-list i {
+        color: #198754;
+        margin-right: 8px;
+    }
+
+
+    /* ================= SECTION HEADING ================= */
+
+    .section-heading {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .section-heading h2 {
+        font-size: 40px;
+        font-weight: bold;
+        color: #12304a;
+        margin-top: 10px;
+    }
+
+    .section-heading p {
+        color: #777;
+    }
+
+
+    /* ================= SERVICES ================= */
+
+    .services-section {
+        padding: 90px 0;
+        background: white;
+    }
+
+    .service-card {
+        padding: 35px 25px;
+        text-align: center;
+        height: 100%;
+        background: #ffffff;
+        border-radius: 18px;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        transition: 0.3s;
+    }
+
+    .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    }
+
+    .service-icon {
+        width: 75px;
+        height: 75px;
+        margin: auto;
+        margin-bottom: 20px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #e8f2ff;
+        color: #0d6efd;
+        font-size: 35px;
+    }
+
+    .service-card h4 {
+        color: #12304a;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    .service-card p {
+        color: #777;
+        line-height: 1.7;
+    }
+
+    .service-card a {
+        color: #0d6efd;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+
+    /* ================= WHY CHOOSE US ================= */
+
+    .why-section {
+        padding: 90px 0;
+        background: #f5faff;
+    }
+
+    .why-card {
+        text-align: center;
+        padding: 30px 20px;
+        background: white;
+        border-radius: 15px;
+        height: 100%;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    }
+
+    .why-card > i {
+        font-size: 42px;
+        color: #0d6efd;
+    }
+
+    .why-card h5 {
+        color: #12304a;
+        font-weight: bold;
+        margin-top: 15px;
+    }
+
+    .why-card p {
+        color: #777;
+    }
+
+
+    /* ================= APPOINTMENT ================= */
+
+    .appointment-section {
+        padding: 70px 0;
+        background: white;
+    }
+
+    .appointment-box {
+        background: linear-gradient(
+            135deg,
+            #0d6efd,
+            #0dcaf0
+        );
+        color: white;
+        padding: 45px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .appointment-box span {
+        font-size: 13px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    .appointment-box h2 {
+        font-size: 35px;
+        font-weight: bold;
+        margin: 10px 0;
+    }
+
+    .appointment-box p {
+        margin: 0;
+    }
+
+    .appointment-box .btn {
+        border-radius: 30px;
+        padding: 12px 25px;
+    }
+
+
+    /* ================= RESPONSIVE ================= */
+
+    @media (max-width: 991px) {
+
+        .hero-section {
+            padding: 60px 0;
+        }
+
+        .hero-section h1 {
+            font-size: 42px;
+        }
+
+        .hero-image-box {
+            margin-top: 40px;
+        }
+
+        .about-image {
+            margin-bottom: 40px;
+        }
+
+        .appointment-box {
+            flex-direction: column;
+            text-align: center;
+        }
+
+    }
+
+
+    @media (max-width: 576px) {
+
+        .hero-section h1 {
+            font-size: 36px;
+        }
+
+        .hero-section p {
+            font-size: 16px;
+        }
+
+        .hero-image {
+            height: 300px;
+        }
+
+        .hero-card {
+            left: 5px;
+            bottom: -10px;
+        }
+
+        .about-section h2,
+        .section-heading h2 {
+            font-size: 30px;
+        }
+
+        .appointment-box {
+            padding: 30px 20px;
+        }
+
+        .appointment-box h2 {
+            font-size: 28px;
+        }
+
+    }
+
+</style>
+
+{% endblock %}
+

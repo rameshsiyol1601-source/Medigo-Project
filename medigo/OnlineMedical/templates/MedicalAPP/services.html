@@ -1,0 +1,504 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+    Services - MediCare
+{% endblock %}
+
+{% block content %}
+
+<style>
+    /* ================= SERVICES PAGE ================= */
+
+    .services-header {
+        background: linear-gradient(135deg, #0d6efd, #0dcaf0);
+        color: white;
+        text-align: center;
+        padding: 70px 20px;
+    }
+
+    .services-header h1 {
+        font-size: 45px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .services-header p {
+        font-size: 18px;
+        max-width: 700px;
+        margin: auto;
+    }
+
+    /* Services Section */
+
+    .services-section {
+        padding: 70px 0;
+        background: #f8f9fa;
+    }
+
+    .section-title {
+        text-align: center;
+        margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+        font-size: 35px;
+        font-weight: 700;
+        color: #212529;
+    }
+
+    .section-title p {
+        color: #6c757d;
+        margin-top: 10px;
+    }
+
+    /* Service Card */
+
+    .service-card {
+        background: white;
+        border-radius: 15px;
+        padding: 35px 25px;
+        text-align: center;
+        height: 100%;
+        border: 1px solid #e9ecef;
+        transition: 0.3s ease;
+    }
+
+    .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .service-icon {
+        width: 75px;
+        height: 75px;
+        background: #e7f1ff;
+        color: #0d6efd;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+        font-size: 32px;
+    }
+
+    .service-card h3 {
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 15px;
+        color: #212529;
+    }
+
+    .service-card p {
+        color: #6c757d;
+        line-height: 1.7;
+        margin-bottom: 0;
+    }
+
+    /* How It Works */
+
+    .how-section {
+        padding: 70px 0;
+        background: white;
+    }
+
+    .step-card {
+        text-align: center;
+        padding: 25px;
+    }
+
+    .step-number {
+        width: 55px;
+        height: 55px;
+        background: #0d6efd;
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        font-weight: 700;
+        margin: 0 auto 20px;
+    }
+
+    .step-card h4 {
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    .step-card p {
+        color: #6c757d;
+    }
+
+    /* CTA */
+
+    .service-cta {
+        padding: 70px 20px;
+        background: #e7f1ff;
+        text-align: center;
+    }
+
+    .service-cta h2 {
+        font-size: 35px;
+        font-weight: 700;
+        color: #212529;
+        margin-bottom: 15px;
+    }
+
+    .service-cta p {
+        color: #6c757d;
+        max-width: 650px;
+        margin: 0 auto 25px;
+    }
+
+    .service-cta .btn {
+        padding: 12px 28px;
+        border-radius: 30px;
+        font-weight: 600;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 768px) {
+
+        .services-header {
+            padding: 50px 15px;
+        }
+
+        .services-header h1 {
+            font-size: 34px;
+        }
+
+        .services-header p {
+            font-size: 16px;
+        }
+
+        .section-title h2 {
+            font-size: 28px;
+        }
+
+        .service-cta h2 {
+            font-size: 28px;
+        }
+    }
+</style>
+
+
+<!-- ================= HEADER ================= -->
+
+<section class="services-header">
+
+    <div class="container">
+
+        <h1>
+            Our Services
+        </h1>
+
+        <p>
+            MediCare provides simple, reliable and convenient healthcare
+            services to help you manage your health and medicines.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+                What We Provide
+            </h2>
+
+            <p>
+                Explore our healthcare and medicine management services.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <!-- Service 1 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-capsule"></i>
+                    </div>
+
+                    <h3>
+                        Medicine Management
+                    </h3>
+
+                    <p>
+                        Easily manage medicine information, including medicine
+                        names, categories, prices and available quantities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 2 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-heart-pulse"></i>
+                    </div>
+
+                    <h3>
+                        Health Care
+                    </h3>
+
+                    <p>
+                        Get access to useful healthcare information and
+                        resources designed to help you make better health
+                        decisions.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 3 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-person-badge"></i>
+                    </div>
+
+                    <h3>
+                        Doctor Consultation
+                    </h3>
+
+                    <p>
+                        Connect with healthcare professionals and get guidance
+                        for your general healthcare needs.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 4 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-calendar-check"></i>
+                    </div>
+
+                    <h3>
+                        Appointment Support
+                    </h3>
+
+                    <p>
+                        Organize your healthcare appointments and keep track
+                        of your planned consultations.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 5 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+
+                    <h3>
+                        Secure Information
+                    </h3>
+
+                    <p>
+                        We focus on providing a secure platform for managing
+                        healthcare and medicine-related information.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 6 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-headset"></i>
+                    </div>
+
+                    <h3>
+                        Customer Support
+                    </h3>
+
+                    <p>
+                        Our support service helps users with general questions
+                        and assistance related to the MediCare platform.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= HOW IT WORKS ================= -->
+
+<section class="how-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+                How MediCare Works
+            </h2>
+
+            <p>
+                Getting started with MediCare is simple.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <div class="col-md-4">
+
+                <div class="step-card">
+
+                    <div class="step-number">
+                        1
+                    </div>
+
+                    <h4>
+                        Create Account
+                    </h4>
+
+                    <p>
+                        Register on MediCare and create your personal account.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="step-card">
+
+                    <div class="step-number">
+                        2
+                    </div>
+
+                    <h4>
+                        Explore Services
+                    </h4>
+
+                    <p>
+                        Browse healthcare services and manage your medicine
+                        information.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="step-card">
+
+                    <div class="step-number">
+                        3
+                    </div>
+
+                    <h4>
+                        Manage Your Health
+                    </h4>
+
+                    <p>
+                        Use MediCare to organize your healthcare-related
+                        information conveniently.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="service-cta">
+
+    <div class="container">
+
+        <h2>
+            Need Healthcare Assistance?
+        </h2>
+
+        <p>
+            Explore MediCare services or contact our support team
+            for more information.
+        </p>
+
+        <a href="/contact/" class="btn btn-primary">
+            Contact Us
+        </a>
+
+        <a href="/medical/add/"
+           class="btn btn-outline-primary ms-2">
+            Add Appointment
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
+

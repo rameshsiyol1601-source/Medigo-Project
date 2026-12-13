@@ -1,0 +1,358 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+    Terms & Conditions - MediCare
+{% endblock %}
+
+{% block content %}
+
+<style>
+    /* ================= TERMS PAGE ================= */
+
+    .terms-header {
+        background: linear-gradient(135deg, #0d6efd, #0dcaf0);
+        color: white;
+        text-align: center;
+        padding: 70px 20px;
+    }
+
+    .terms-header h1 {
+        font-size: 45px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .terms-header p {
+        font-size: 18px;
+        max-width: 700px;
+        margin: auto;
+    }
+
+    .terms-section {
+        padding: 60px 0;
+        background: #f8f9fa;
+    }
+
+    .terms-container {
+        max-width: 950px;
+        margin: auto;
+        background: white;
+        padding: 45px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .terms-container h2 {
+        color: #0d6efd;
+        font-size: 25px;
+        font-weight: 600;
+        margin-top: 30px;
+        margin-bottom: 12px;
+    }
+
+    .terms-container h2:first-child {
+        margin-top: 0;
+    }
+
+    .terms-container p {
+        color: #555;
+        line-height: 1.8;
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .terms-container ul {
+        padding-left: 25px;
+        margin-bottom: 20px;
+    }
+
+    .terms-container li {
+        color: #555;
+        line-height: 1.8;
+        margin-bottom: 8px;
+    }
+
+    .important-box {
+        background: #e7f1ff;
+        border-left: 5px solid #0d6efd;
+        padding: 20px;
+        border-radius: 8px;
+        margin: 25px 0;
+    }
+
+    .important-box strong {
+        color: #0d6efd;
+    }
+
+    .terms-footer {
+        text-align: center;
+        margin-top: 35px;
+        padding-top: 25px;
+        border-top: 1px solid #dee2e6;
+        color: #6c757d;
+    }
+
+    .terms-footer .btn {
+        margin-top: 15px;
+        padding: 10px 25px;
+        border-radius: 25px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media (max-width: 768px) {
+
+        .terms-header {
+            padding: 50px 15px;
+        }
+
+        .terms-header h1 {
+            font-size: 34px;
+        }
+
+        .terms-header p {
+            font-size: 16px;
+        }
+
+        .terms-container {
+            padding: 25px 20px;
+        }
+
+        .terms-container h2 {
+            font-size: 21px;
+        }
+    }
+</style>
+
+
+<!-- ================= HEADER ================= -->
+
+<section class="terms-header">
+
+    <div class="container">
+
+        <h1>
+            Terms & Conditions
+        </h1>
+
+        <p>
+            Please read these terms carefully before using the MediCare
+            website and its services.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TERMS CONTENT ================= -->
+
+<section class="terms-section">
+
+    <div class="container">
+
+        <div class="terms-container">
+
+            <!-- 1 -->
+
+            <h2>
+                1. Acceptance of Terms
+            </h2>
+
+            <p>
+                By accessing and using MediCare, you agree to follow these
+                Terms & Conditions. If you do not agree with any part of
+                these terms, please do not use the website.
+            </p>
+
+
+            <!-- 2 -->
+
+            <h2>
+                2. About MediCare
+            </h2>
+
+            <p>
+                MediCare is an online healthcare management platform designed
+                to provide general healthcare information and medicine
+                management features.
+            </p>
+
+
+            <!-- Important Notice -->
+
+            <div class="important-box">
+
+                <strong>
+                    Important:
+                </strong>
+
+                MediCare does not replace professional medical advice,
+                diagnosis, or treatment. Always consult a qualified healthcare
+                professional for medical decisions.
+            </div>
+
+
+            <!-- 3 -->
+
+            <h2>
+                3. Use of Website
+            </h2>
+
+            <p>
+                Users agree to use the MediCare website responsibly and
+                lawfully.
+            </p>
+
+            <ul>
+                <li>Do not use the website for illegal activities.</li>
+                <li>Do not provide false or misleading information.</li>
+                <li>Do not attempt to damage or disrupt the website.</li>
+                <li>Do not access another user's account without permission.</li>
+                <li>Use the website only for its intended purpose.</li>
+            </ul>
+
+
+            <!-- 4 -->
+
+            <h2>
+                4. User Account
+            </h2>
+
+            <p>
+                Some features may require you to create an account. You are
+                responsible for keeping your account information accurate and
+                maintaining the confidentiality of your login credentials.
+            </p>
+
+
+            <!-- 5 -->
+
+            <h2>
+                5. Medicine Information
+            </h2>
+
+            <p>
+                Medicine information available through MediCare is provided
+                for general informational purposes. Users should verify
+                medicine information with a doctor, pharmacist, or other
+                qualified healthcare professional before using medication.
+            </p>
+
+
+            <!-- 6 -->
+
+            <h2>
+                6. Medical Disclaimer
+            </h2>
+
+            <p>
+                The information provided on MediCare should not be considered
+                medical diagnosis or treatment. MediCare is not responsible
+                for medical decisions made solely on the basis of information
+                available on this website.
+            </p>
+
+
+            <!-- 7 -->
+
+            <h2>
+                7. Privacy
+            </h2>
+
+            <p>
+                We respect user privacy and aim to protect information
+                provided through the website. Users should avoid submitting
+                unnecessary confidential or sensitive information.
+            </p>
+
+
+            <!-- 8 -->
+
+            <h2>
+                8. Intellectual Property
+            </h2>
+
+            <p>
+                The design, content, logo, graphics and other materials
+                available on MediCare may be protected by applicable
+                intellectual property laws. Unauthorized copying or
+                distribution is not permitted.
+            </p>
+
+
+            <!-- 9 -->
+
+            <h2>
+                9. Third-Party Links</h2>
+
+            <p>
+                MediCare may contain links to external websites. We are not
+                responsible for the content, privacy practices, or services
+                provided by third-party websites.
+            </p>
+
+
+            <!-- 10 -->
+
+            <h2>
+                10. Limitation of Liability
+            </h2>
+
+            <p>
+                MediCare is provided on an "as available" basis. We do not
+                guarantee that the website will always be available,
+                error-free, or completely accurate.
+            </p>
+
+
+            <!-- 11 -->
+
+            <h2>
+                11. Changes to Terms
+            </h2>
+
+            <p>
+                We may update these Terms & Conditions from time to time.
+                Any changes will be reflected on this page. Users are
+                encouraged to review the terms periodically.
+            </p>
+
+
+            <!-- 12 -->
+
+            <h2>
+                12. Contact Us
+            </h2>
+
+            <p>
+                If you have questions about these Terms & Conditions,
+                please contact the MediCare support team.
+            </p>
+
+
+            <!-- Footer -->
+
+            <div class="terms-footer">
+
+                <p>
+                    Thank you for using MediCare.
+                </p>
+
+                <a href="/contact/"
+                   class="btn btn-primary">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
+
